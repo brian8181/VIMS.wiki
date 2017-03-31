@@ -1,6 +1,6 @@
 Welcome to the VIMS wiki!
 
-# Todo
+### Todo
 * Finish clockin-out code
 * Look into admin side
 * Test, Test, Test

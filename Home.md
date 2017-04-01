@@ -12,7 +12,7 @@ Welcome to the VIMS wiki!
 
 ## Trello Tasks (Functionality only, no css yet)
 ### In Progress
-* 
+* Volunteer LookUp: https://trello.com/c/X15VQXKh
 ### Completed
 * Volunteer Clocked in/out view - https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
 * Volunteer Clock Out - https://trello.com/c/c0oJavry

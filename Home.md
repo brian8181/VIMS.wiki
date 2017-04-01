@@ -1,11 +1,14 @@
 Welcome to the VIMS wiki!
 
-### Todo
+## Todo
 * Finish clockin-out code
 * Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
 * Look into admin side
 * Test, Test, Test
 
-## Trello Task
+## Trello Tasks (Functionality only, no css yet)
+### In Progress
+* 
+### Completed
 * Volunteer Clocked in/out view: https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
 * Volunteer Clock Out: https://trello.com/c/c0oJavry

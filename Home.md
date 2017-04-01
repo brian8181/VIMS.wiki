@@ -7,4 +7,4 @@ Welcome to the VIMS wiki!
 * Test, Test, Test
 
 ## Trello Task
-* Clocked in/out view: ttps://trello.com/c/pNKtLAsA 
+* Clocked in/out view: https://trello.com/c/pNKtLAsA 

@@ -1,6 +1,6 @@
 Welcome to the VIMS wiki!
 ## Public Branches
-* **master** - _merge here when ready for production_
+* **master** - _merge here when ready for production & pull request_
 * **develop** - _tested ready for pull request_
 * **work_in_porgress** - _unstable, possibly untested, in development_
 

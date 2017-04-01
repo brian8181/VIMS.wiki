@@ -20,6 +20,3 @@ Welcome to the VIMS wiki!
 * Volunteer Clock out: https://trello.com/c/c0oJavry
 * Volunteer Clock out: https://trello.com/c/dNb7Y14L
 * https://trello.com/c/XJIKTcc4
-
-# Use Cases
-* 

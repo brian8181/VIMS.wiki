@@ -1,4 +1,3 @@
-# Todo
 * Finish clockin-out code
 * Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
 * Look into admin side

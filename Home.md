@@ -1,8 +1,8 @@
 Welcome to the VIMS wiki!
 ## Branches
-* master - _not generally used_ 
-* develop - _tested ready for pull request_
-* work_in_porgress - _unstable, possibly untested, in development_
+* **master** - _not generally used_ 
+* **develop** - _tested ready for pull request_
+* **work_in_porgress** - _unstable, possibly untested, in development_
 
 ## Todo
 * Finish clockin-out code

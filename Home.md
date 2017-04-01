@@ -10,7 +10,7 @@ Welcome to the VIMS wiki!
 ### In Progress
 * 
 ### Completed
-* Volunteer Clocked in/out view - https://trello.com/c/pNKtLAsA / https://trello.com/c/NEW6VQn4
+* Volunteer Clocked in/out view - https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
 * Volunteer Clock Out - https://trello.com/c/c0oJavry
 * Volunteer Clock Out - https://trello.com/c/dNb7Y14L
 

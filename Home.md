@@ -1,5 +1,5 @@
 Welcome to the VIMS wiki!
-## Branches
+## My Public Branches
 * **master** - _not generally used_ 
 * **develop** - _tested ready for pull request_
 * **work_in_porgress** - _unstable, possibly untested, in development_

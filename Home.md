@@ -4,12 +4,6 @@ Welcome to the VIMS wiki!
 * **develop** - _latest, tested ready for pull request_
 * **work_in_porgress** - _personal work, unstable, possibly untested, in development_
 
-## Todo
-* Finish clockin-out code
-* Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
-* Look into admin side
-* Test, Test, Test
-
 ## Trello Tasks (Functionality only, no css yet)
 ### In Progress
 * Volunteer LookUp: https://trello.com/c/X15VQXKh
@@ -26,6 +20,12 @@ Welcome to the VIMS wiki!
 * Volunteer Clock out: https://trello.com/c/c0oJavry
 * Volunteer Clock out: https://trello.com/c/dNb7Y14L
 * https://trello.com/c/XJIKTcc4
+
+## Todo
+* Finish clockin-out code
+* Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
+* Look into admin side
+* Test, Test, Test
 
 ## Use Cases
 * 

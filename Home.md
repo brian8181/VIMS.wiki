@@ -1,5 +1,8 @@
 Welcome to the VIMS wiki!
-
+## Branches
+* master not generally used 
+* develop - tested ready for pull request
+* work_in_porgress - unstable, possiblly untested, in development
 ## Todo
 * Finish clockin-out code
 * Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))

@@ -18,7 +18,7 @@ Welcome to the VIMS wiki!
 * Show case#: https://trello.com/c/WMUXZ0mq, https://trello.com/c/DODs51lC
 * Show Clock: https://trello.com/c/GIcOe6xO
 * Show Status: https://trello.com/c/sDGHaioZ
-* Timeout Back to Home Timer: https://trello.com/c/ZSvPrgTw
+* Back to Home Timer: https://trello.com/c/ZSvPrgTw
 ### Completed
 * Volunteer Clocked in/out view - https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
 * Volunteer Clock out - https://trello.com/c/c0oJavry

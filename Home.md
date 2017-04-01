@@ -21,11 +21,11 @@ Welcome to the VIMS wiki!
 * Volunteer Clock out: https://trello.com/c/dNb7Y14L
 * https://trello.com/c/XJIKTcc4
 
-## Todo
+# Todo
 * Finish clockin-out code
 * Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
 * Look into admin side
 * Test, Test, Test
 
-## Use Cases
+# Use Cases
 * 

@@ -19,11 +19,12 @@ Welcome to the VIMS wiki!
 * Show Clock: https://trello.com/c/GIcOe6xO
 * Show Status: https://trello.com/c/sDGHaioZ
 * Show Location Name: https://trello.com/c/Da2ML7Lh
+* Photo Capture Clock in/out: https://trello.com/c/5RvFSLFs
 * Back to Home Timer: https://trello.com/c/ZSvPrgTw
 ### Completed
-* Volunteer Clocked in/out view - https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
-* Volunteer Clock out - https://trello.com/c/c0oJavry
-* Volunteer Clock out - https://trello.com/c/dNb7Y14L
+* Volunteer Clocked in/out view: https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
+* Volunteer Clock out: https://trello.com/c/c0oJavry
+* Volunteer Clock out: https://trello.com/c/dNb7Y14L
 * https://trello.com/c/XJIKTcc4
 
 ## Use Cases

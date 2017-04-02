@@ -7,19 +7,19 @@ Welcome to the VIMS wiki!
 ## Trello Tasks (Functionality only, no css yet)
 ### In Progress
 * Volunteer LookUp: https://trello.com/c/X15VQXKh
-* Volunteer All Ready Clocked in view: https://trello.com/c/FnHB2dAj
-* Show case#: https://trello.com/c/WMUXZ0mq, https://trello.com/c/DODs51lC
+* Volunteer All Ready Clocked In View: https://trello.com/c/FnHB2dAj
+* Show Case#: https://trello.com/c/WMUXZ0mq, https://trello.com/c/DODs51lC
 * Show Clock: https://trello.com/c/GIcOe6xO
 * Show Status: https://trello.com/c/sDGHaioZ
 * Show Location Name: https://trello.com/c/Da2ML7Lh
-* Photo Capture Clock in/out: https://trello.com/c/5RvFSLFs
+* Photo Capture Clock In/Out: https://trello.com/c/5RvFSLFs
 
 ### Completed
-* Volunteer Clocked in/out view: https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
-* Volunteer Clock out: https://trello.com/c/c0oJavry
-* Volunteer Clock in: https://trello.com/c/dNb7Y14L
+* Volunteer Clocked In/Out View: https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
+* Volunteer Clock Out: https://trello.com/c/c0oJavry
+* Volunteer Clock In: https://trello.com/c/dNb7Y14L
 * Show Volunteer Recent: https://trello.com/c/XJIKTcc4
-* Volunteer Clock in/out Return to Home link: https://trello.com/c/Di3pVryh
+* Volunteer Clock In/Out Return to Home link: https://trello.com/c/Di3pVryh
 * Back to Home Timer: https://trello.com/c/ZSvPrgTw
 
 ### Future

@@ -17,7 +17,7 @@ Welcome to the VIMS wiki!
 ### Completed
 * Volunteer Clocked in/out view: https://trello.com/c/pNKtLAsA, https://trello.com/c/NEW6VQn4
 * Volunteer Clock out: https://trello.com/c/c0oJavry
-* Volunteer Clock out: https://trello.com/c/dNb7Y14L
+* Volunteer Clock in: https://trello.com/c/dNb7Y14L
 * Show Volunteer Recent: https://trello.com/c/XJIKTcc4
 * Volunteer Clock in/out Return to Home link: https://trello.com/c/Di3pVryh
 * Back to Home Timer: https://trello.com/c/ZSvPrgTw

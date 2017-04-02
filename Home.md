@@ -24,3 +24,4 @@ Welcome to the VIMS wiki!
 
 ### Future
 * https://trello.com/c/xwR7Sc4q
+* Create Volunteer Account: https://trello.com/c/w7100Jfk

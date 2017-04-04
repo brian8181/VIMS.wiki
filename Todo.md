@@ -3,4 +3,4 @@
 * Research Security ([Introduction to ASP.NET Identity](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity))
 * View CSS
 * Look into admin side
-* Test, Test, Test
+* Add Unit Test project

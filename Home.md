@@ -7,7 +7,6 @@ Welcome to the VIMS wiki!
 ## Trello Tasks (Functionality only, no css yet)
 ### In Progress
 * Show Case#: https://trello.com/c/WMUXZ0mq, https://trello.com/c/DODs51lC
-* Show Clock: https://trello.com/c/GIcOe6xO
 * Show Status: https://trello.com/c/sDGHaioZ
 * Show Location Name: https://trello.com/c/Da2ML7Lh
 * Photo Capture Clock In/Out: https://trello.com/c/5RvFSLFs
@@ -21,6 +20,7 @@ Welcome to the VIMS wiki!
 * Volunteer Clock In/Out Return to Home link: https://trello.com/c/Di3pVryh
 * Back to Home Timer: https://trello.com/c/ZSvPrgTw
 * Volunteer All Ready Clocked In View: https://trello.com/c/FnHB2dAj
+* Show Clock: https://trello.com/c/GIcOe6xO
 
 ### Future
 * https://trello.com/c/xwR7Sc4q

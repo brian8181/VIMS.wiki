@@ -4,3 +4,4 @@
 * View CSS
 * Look into admin side
 * Add Unit Test project
+* Setup some kind of issue tracking (Trello?)

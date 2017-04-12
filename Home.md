@@ -26,3 +26,4 @@ Welcome to the VIMS wiki!
 ### Future
 * Create Volunteer Account: https://trello.com/c/w7100Jfk
 * Ack Policy: https://trello.com/c/nqrXRC0R
+* Add Location: https://trello.com/c/Z4gxHWXO

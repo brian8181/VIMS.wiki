@@ -21,7 +21,7 @@ Welcome to the VIMS wiki!
 * Show Clock: https://trello.com/c/GIcOe6xO
 * Show Location Name: https://trello.com/c/Da2ML7Lh
 * Show Case#: https://trello.com/c/WMUXZ0mq, https://trello.com/c/DODs51lC
+* No Previous Clockout: https://trello.com/c/xwR7Sc4q
 
 ### Future
-* https://trello.com/c/xwR7Sc4q
 * Create Volunteer Account: https://trello.com/c/w7100Jfk

@@ -27,3 +27,5 @@ Welcome to the VIMS wiki!
 * Create Volunteer Account: https://trello.com/c/w7100Jfk
 * Ack Policy: https://trello.com/c/nqrXRC0R
 * Add Location: https://trello.com/c/Z4gxHWXO
+* Edit Location: https://trello.com/c/HwsUl0Wi
+* Delete Location: https://trello.com/c/lQYGttKF

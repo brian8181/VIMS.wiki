@@ -1,2 +1,2 @@
 * Blank name in Lookup 
-* There is no way to choose a Profile of Photo from the many
+* There is no way to choose a Profile or Photo from the many

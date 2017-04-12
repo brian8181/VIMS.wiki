@@ -8,6 +8,9 @@ Welcome to the VIMS wiki!
 ### In Progress
 * Show Status: https://trello.com/c/sDGHaioZ
 * Photo Capture Clock In/Out: https://trello.com/c/5RvFSLFs
+* Add Location: https://trello.com/c/Z4gxHWXO
+* Edit Location: https://trello.com/c/HwsUl0Wi
+* Delete Location: https://trello.com/c/lQYGttKF
 
 ### Completed
 * Volunteer LookUp: https://trello.com/c/X15VQXKh
@@ -26,6 +29,3 @@ Welcome to the VIMS wiki!
 ### Future
 * Create Volunteer Account: https://trello.com/c/w7100Jfk
 * Ack Policy: https://trello.com/c/nqrXRC0R
-* Add Location: https://trello.com/c/Z4gxHWXO
-* Edit Location: https://trello.com/c/HwsUl0Wi
-* Delete Location: https://trello.com/c/lQYGttKF

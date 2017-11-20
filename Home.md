@@ -1,8 +1,7 @@
 Welcome to the VIMS wiki!
 ## Public Branches
-* **master** - _merge here when ready for production & pull request_
-* **develop** - _latest, tested ready for pull request_
-* **work_in_porgress** - _personal work, unstable, possibly untested, in development_
+* **master** 
+* **work_in_porgress** - _general feature branch, personal work, unstable, possibly untested, in development_
 
 ## Trello Tasks (Functionality only, no css yet)
 ### In Progress
